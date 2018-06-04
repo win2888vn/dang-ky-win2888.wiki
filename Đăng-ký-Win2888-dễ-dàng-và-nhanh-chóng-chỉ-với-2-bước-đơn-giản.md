@@ -17,3 +17,5 @@ Hệ thống sẽ chuyển bạn sang 1 trang khác với giao diện đăng ký
 Sau khi điền đầy đủ thông tin các bạn bấm vào Gửi đề hoàn tất đăng ký tài khoản Win2888
 
 ## Giới thiệu về nhà cái Win2888
+
+Win2888 là một trong những nhà cái lớn và uy tín nhất Châu Á hiện nay với rất nhiều trò chơi hấp dẫn, trong đó nổi bật nhất là trò chơi đánh lô đề online
