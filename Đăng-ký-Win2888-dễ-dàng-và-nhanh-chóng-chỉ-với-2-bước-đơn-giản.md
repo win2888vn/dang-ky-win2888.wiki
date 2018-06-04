@@ -19,3 +19,7 @@ Sau khi điền đầy đủ thông tin các bạn bấm vào Gửi đề hoàn 
 ## Giới thiệu về nhà cái Win2888
 
 Win2888 là một trong những nhà cái lớn và uy tín nhất Châu Á hiện nay với rất nhiều trò chơi hấp dẫn, trong đó nổi bật nhất là trò chơi đánh lô đề online với tỷ lệ ăn rất cao. Với tỷ lệ 1 ăn 99,5 hiện Win2888 là nhà cái có tỷ lệ ăn cao nhất hiện nay trên thị trường lô đề online
+
+Ngoài đánh lô đề online thì Win2888 còn các trò chơi khác là cá cược thể thao, đánh bài online, xóc đĩa, đua cá, đua xe... Hiện Win2888 đã rất phổ biến ở các quốc gia thuộc Đông Nam Á như Việt Nam, Thái Lan, Campuchia….
+
+Không như những sòng bạc, casino trái phép tại Campuchia, Win2888 đã được cấp phép và đi vào hoạt động hoàn toàn hợp pháp. Win2888 luôn được theo dõi và quản lý thường xuyên nhằm đảm bảo tính công bằng trong các trò chơi. Vì vậy nếu bạn tự tin vào khả năng đánh bạc và vận may của mình, hãy đến và gắn bó với Win2888 – sòng bạc casino tốt nhất hiện nay tại Campuchia để thử thách vận may và thu lại số tiền thưởng đáng giá.
