@@ -1,1 +1,1 @@
-Welcome to the dang-ky-win2888 wiki!
+Win2888 đang được biết đến là một trong nhữn nhà cái lô đề online, cá cược thể thao, đánh bài trực tuyến, casino online hàng đầu tại VN với rất nhiều chương trình khuyến mãi hấp dẫn.
